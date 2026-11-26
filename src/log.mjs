@@ -1,4 +1,3 @@
-// @ts-check
 import { styleText } from 'node:util'
 
 /** @template T @typedef {T | readonly T[]} MaybeList */

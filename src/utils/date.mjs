@@ -1,4 +1,3 @@
-// @ts-check
 const FRIDAY_DAY_OF_WEEK = 5
 const dateFormatter = new Intl.DateTimeFormat('en-US', {
   month: 'short',

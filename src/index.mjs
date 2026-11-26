@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// @ts-check
+
 import info from '#package.json' with { type: 'json' }
 import {
   addDays,
