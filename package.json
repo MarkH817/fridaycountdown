@@ -3,29 +3,11 @@
   "version": "3.1.2",
   "description": "A command-line tool for displaying the time until the next Friday",
   "keywords": [
-    "friday",
+    "cli",
     "countdown",
-    "cli"
+    "friday"
   ],
-  "bin": {
-    "fridaycountdown": "./src/index.mjs"
-  },
-  "scripts": {
-    "start": "node ./src/index.mjs",
-    "test": "node --test"
-  },
-  "main": "./src/index.mjs",
-  "imports": {
-    "#utils": "./src/utils/index.mjs",
-    "#utils/*": "./src/utils/*",
-    "#package.json": "./package.json"
-  },
-  "exports": null,
-  "type": "module",
   "license": "MIT",
-  "engines": {
-    "node": ">=22"
-  },
   "author": {
     "name": "Mark Hernandez",
     "email": "mark@lion-byte.com",
@@ -35,7 +17,33 @@
     "type": "git",
     "url": "git@github.com:MarkH817/fridaycountdown.git"
   },
+  "bin": {
+    "fridaycountdown": "./src/index.mjs"
+  },
+  "type": "module",
+  "main": "./src/index.mjs",
+  "imports": {
+    "#utils/*": "./src/utils/*",
+    "#package.json": "./package.json"
+  },
+  "exports": null,
+  "scripts": {
+    "start": "node ./src/index.mjs",
+    "test": "node --test",
+    "lint": "run-s -l lint:*",
+    "lint:oxlint": "oxlint",
+    "lint:oxfmt": "oxfmt",
+    "prepare": "husky"
+  },
   "devDependencies": {
-    "@types/node": "^25.2.0"
+    "@types/node": "^26.6.11",
+    "husky": "^9.1.7",
+    "nano-staged": "^1.0.2",
+    "npm-run-all2": "^9.1.0",
+    "oxfmt": "^0.80.0",
+    "oxlint": "^1.95.0"
+  },
+  "engines": {
+    "node": ">=22"
   }
 }

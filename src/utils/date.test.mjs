@@ -1,12 +1,7 @@
 // @ts-check
 import assert from 'node:assert'
 import { describe, it } from 'node:test'
-import {
-  addDays,
-  daysUntilFriday,
-  formatDate,
-  formatRelativeDays,
-} from './date.mjs'
+import { addDays, daysUntilFriday } from './date.mjs'
 
 describe('date', () => {
   // 1969/12/31 (Wednesday)

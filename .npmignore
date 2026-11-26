@@ -4,3 +4,6 @@
 .vscode
 *.test.mjs
 CHANGELOG.md
+.ox*.json
+.husky
+.nano-staged.json

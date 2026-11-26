@@ -6,7 +6,7 @@ import {
   daysUntilFriday,
   formatDate,
   formatRelativeDays,
-} from '#utils'
+} from '#utils/date.mjs'
 import { parse } from './args.mjs'
 import { rainbowLog, styledLog } from './log.mjs'
 
