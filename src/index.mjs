@@ -7,8 +7,8 @@ import {
   formatDate,
   formatRelativeDays,
 } from '#utils/date.mjs'
+import { rainbowLog, styledLog } from '#utils/log.mjs'
 import { parse } from './args.mjs'
-import { rainbowLog, styledLog } from './log.mjs'
 
 const args = parse(process.argv.slice(2))
 
