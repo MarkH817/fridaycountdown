@@ -27,3 +27,9 @@
 - Add tests using Node's test runner
 - Add `"exports": null` to `package.json`
 - Add subpath imports to `package.json`
+
+### 3.2.0
+
+- Add messages for non-Friday days
+- Apply rainbow style to whole message on Fridays
+- Deprecate `-r` / `--red` flag
