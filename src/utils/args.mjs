@@ -1,4 +1,3 @@
-// @ts-check
 import { parseArgs } from 'node:util'
 
 /** @satisfies {import('node:util').ParseArgsOptionsConfig} */

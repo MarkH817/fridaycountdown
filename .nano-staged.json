@@ -1,0 +1,4 @@
+{
+  "*.{mjs}": ["oxlint", "oxfmt"],
+  "*.{json,md,yaml,yml}": ["oxfmt --no-error-on-unmatched-pattern"]
+}
