@@ -1,18 +1,28 @@
-const FRIDAY_DAY_OF_WEEK = 5
-const dateFormatter = new Intl.DateTimeFormat('en-US', {
+/** @enum {number} */
+export const DAY_OF_WEEK = {
+  SUNDAY: 0,
+  MONDAY: 1,
+  TUESDAY: 2,
+  WEDNESDAY: 3,
+  THURSDAY: 4,
+  FRIDAY: 5,
+  SATURDAY: 6,
+}
+
+const dateFormatter = new Intl.DateTimeFormat(navigator.language, {
   month: 'short',
   day: '2-digit',
   year: 'numeric',
   weekday: 'long',
 })
-const relativeDateFormatter = new Intl.RelativeTimeFormat('en-US', {
+const relativeDateFormatter = new Intl.RelativeTimeFormat(navigator.language, {
   numeric: 'auto',
   style: 'long',
 })
 
 /** @param {Date} date */
 export function daysUntilFriday(date) {
-  return (FRIDAY_DAY_OF_WEEK - date.getDay() + 7) % 7
+  return (DAY_OF_WEEK.FRIDAY - date.getDay() + 7) % 7
 }
 
 /**
